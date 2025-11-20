@@ -10,7 +10,7 @@
     "subtitle": "If you don't have a key, contact Admin. Otherwise, enter your key and press Login.",
     "loginButtonText": "Login",
     "adminButtonText": "Get Key",
-    "adminUrl": "https://t.me/CYBER_H4CKINGG"
+    "adminUrl": "https://t.me/your_channel"
   },
   "updateDialog": {
     "title": "Critical Update!",
@@ -19,7 +19,7 @@
     "downloadUrl": "https://example.com/app.apk",
     "showAdminButton": true,
     "adminButtonText": "Help",
-    "adminUrl": "https://t.me/CYBER_H4CKINGG"
+    "adminUrl": "https://t.me/your_channel"
   },
   "keys": {
     "VIP-USER": {
@@ -65,7 +65,7 @@
     "SIMPLE-KEY": "2025-01-01",
     "dpmods123": {
       "expiry": "1h",
-      "interval": "everytime",
+      "interval": "1h",
       "toast": ""
     },
     "CBMODS-L0QS": {
@@ -131,8 +131,13 @@
     "CBMOODFvdv": "everytime",
     "dpadmin": {
       "expiry": "2025-11-20",
-      "interval": "1d",
+      "interval": "everytime",
       "toast": "Subscribe CBMods"
+    },
+    "dpadmin123": {
+      "expiry": "1h",
+      "interval": "everytime",
+      "toast": "Trial key "
     }
   }
 }
